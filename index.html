@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="" />
+    <title></title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <aside class="rail"><a class="rail-mark" href="#home" aria-label="回到首页">森</a><span>小小画室</span><i></i><small>2026</small></aside>
+    <header class="header"><a class="wordmark" href="#home" data-bind="brand.alias"></a><nav aria-label="主导航"><a href="#home">首页</a><a href="#works">作品集</a><a href="#characters">原创角色</a><a href="#commission">接稿</a><a href="#contact">联系</a></nav></header>
+    <main id="main">
+      <section class="hero" id="home"><figure class="hero-image"><img id="hero-art" alt="" /><figcaption><span id="hero-art-number"></span><span id="hero-art-caption"></span></figcaption></figure><div class="hero-copy"><p class="kicker" data-bind="hero.kicker"></p><h1 data-bind="hero.lead"></h1><p data-bind="hero.detail"></p><a class="line-link" href="#works">查看作品集 <span aria-hidden="true">→</span></a></div></section>
+      <section class="works section" id="works" aria-labelledby="works-title"><div class="section-title"><span>01</span><h2 id="works-title" data-bind="projects.title"></h2><p data-bind="projects.intro"></p></div><div class="catalog" id="works-catalog"></div></section>
+      <section class="characters section" id="characters" aria-labelledby="characters-title"><div class="section-title"><span>02</span><h2 id="characters-title">原创角色</h2><p>两个角色，两种温度。</p></div><div class="character-blend" id="character-blend"></div></section>
+      <section class="commission section" id="commission" aria-labelledby="commission-title"><div class="section-title"><span>03</span><h2 id="commission-title" data-bind="commission.title"></h2><p data-bind="commission.intro"></p></div><div class="commission-grid"><ol id="commission-process"></ol><dl id="commission-prices"></dl></div></section>
+      <section class="contact section" id="contact" aria-labelledby="contact-title"><div class="section-title"><span>04</span><h2 id="contact-title">联系</h2></div><div class="contact-body"><p data-bind="contact.message"></p><div id="contact-links"></div></div></section>
+    </main>
+    <footer><span>© <span id="year"></span> </span><span data-bind="footer.copyright"></span><span> · </span><span data-bind="footer.note"></span></footer>
+    <div class="project-dialog" id="project-dialog" hidden>
+      <div class="project-dialog-backdrop" data-dialog-close></div>
+      <section class="project-dialog-panel" role="dialog" aria-modal="true" aria-labelledby="project-dialog-title">
+        <button class="project-dialog-close" type="button" data-dialog-close aria-label="关闭作品详情">×</button>
+        <div class="project-dialog-content"><img class="project-dialog-image" id="project-dialog-image" alt="" /><div class="project-dialog-copy"><p class="kicker">作品说明</p><h2 id="project-dialog-title"></h2><p id="project-dialog-detail"></p><a class="line-link" id="project-dialog-link" href="#"></a></div></div>
+      </section>
+    </div>
+    <script src="./site-config.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
